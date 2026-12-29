@@ -10,9 +10,3 @@ pull_request_rules:
   - name: keep rebased
     conditions: [head = rel-rebase]
     actions: {rebase: {}}
-  - name: squash
-    conditions: [head = rel-squash]
-    actions: {squash: {commit_message: all-commits}}
-  - name: delete closed
-    conditions: [head = rel-delete, closed]
-    actions: {delete_head_branch: {}}
