@@ -1,8 +1,5 @@
 queue_rules:
   - name: default
     merge_method: merge
-commands_restrictions:
-  queue:
-    conditions:
-      - sender-permission >= write
+    queue_conditions:
       - base = v-dev
