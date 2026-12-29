@@ -1,12 +1,7 @@
-conflict_resolvers:
-  - auto: true
 queue_rules:
   - name: default
     merge_method: merge
-pull_request_rules:
-  - name: keep updated
-    conditions: [head = rel-update]
-    actions: {update: {}}
-  - name: keep rebased
-    conditions: [head = rel-rebase]
-    actions: {rebase: {}}
+    merge_conditions:
+      - or:
+        - -label = needs-ci
+        - check-success = ci
