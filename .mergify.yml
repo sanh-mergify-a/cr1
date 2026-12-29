@@ -1,7 +1,3 @@
 queue_rules:
   - name: default
     merge_method: merge
-    merge_conditions:
-      - or:
-        - -label = needs-ci
-        - check-success = ci
