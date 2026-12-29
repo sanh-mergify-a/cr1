@@ -3,3 +3,16 @@ conflict_resolvers:
 queue_rules:
   - name: default
     merge_method: merge
+pull_request_rules:
+  - name: keep updated
+    conditions: [head = rel-update]
+    actions: {update: {}}
+  - name: keep rebased
+    conditions: [head = rel-rebase]
+    actions: {rebase: {}}
+  - name: squash
+    conditions: [head = rel-squash]
+    actions: {squash: {commit_message: all-commits}}
+  - name: delete closed
+    conditions: [head = rel-delete, closed]
+    actions: {delete_head_branch: {}}
